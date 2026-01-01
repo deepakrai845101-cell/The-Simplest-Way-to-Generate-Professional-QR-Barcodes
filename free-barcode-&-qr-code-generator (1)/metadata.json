@@ -1,0 +1,7 @@
+{
+  "name": "Free Barcode & QR Code Generator",
+  "description": "A premium, 100% client-side tool for generating professional-grade barcodes and QR codes instantly without any signups or watermarks.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

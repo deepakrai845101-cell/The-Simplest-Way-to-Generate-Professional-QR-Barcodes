@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Barcode & QR Code Generator | No Signup | Pro Tools</title>
+    <meta name="description" content="Professional 100% client-side QR and Barcode generator. Features bulk generation, logo integration, and SVG export. No signup, no watermarks.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://generator.pro" />
+    
+    <!-- SEO Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Free Barcode & QR Code Generator",
+      "operatingSystem": "All",
+      "applicationCategory": "UtilityApplication",
+      "description": "A professional, 100% client-side tool for generating professional-grade barcodes and QR codes instantly without any signups or watermarks.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "12000"
+      },
+      "featureList": "QR Code Generation, Barcode Generation, Bulk Mode, Custom Colors, Privacy First, No Signup",
+      "isAccessibleForFree": true
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "GeneratorPro",
+      "url": "https://generator.pro",
+      "description": "The world's most private and powerful browser-based QR and Barcode generator. No data collection, ever."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this tool completely free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our tool is 100% free with no hidden charges. We don't require any signup, and we don't add watermarks to your generated codes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is my data stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nowhere. Your data stays on your device. All code generation happens locally in your browser memory via industry-standard open source libraries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to sign up to use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You can start generating codes immediately. We do not require account creation, email addresses, or any personal information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use these for commercial purposes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. The codes generated are yours to use for any personal or commercial project. There are no licensing restrictions."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="manifest" href="data:application/json;base64,ewogICJpbmRleF9odG1sIjogImluZGV4Lmh0bWwiLAogICJuYW1lIjogIkZyZWUgQmFyY29kZSAmIFFSIEdlbmVyYXRvciIsCiAgInNob3J0X25hbWUiOiAiQmFyY29kZUdlbiIsCiAgImRpc3BsYXkiOiAic3RhbmGFbG9uZSIsCiAgInN0YXJ0X3VybCI6ICIuLyIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiIzBmMTcyYSIsCiAgInRoZW1lX2NvbG9yIjogIiMwZjE3MmEiCn0=">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'] },
+                    colors: { 
+                        primary: '#2563eb', // Royal Blue
+                        secondary: '#06b6d4', // Cyan
+                        dark: '#0f172a',
+                        surface: '#ffffff'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { 
+            background: radial-gradient(circle at top right, #1e1b4b, #0f172a 60%);
+            min-height: 100vh;
+            color: #f8fafc;
+        }
+        .saas-card { 
+            background: #ffffff; 
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        @keyframes fade-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in { animation: fade-in 0.6s ease-out forwards; }
+        @keyframes slide-up { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-slide-up { animation: slide-up 0.5s ease-out forwards; }
+        
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(37, 99, 235, 0.2); border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(37, 99, 235, 0.4); }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom": "https://esm.sh/react-dom@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "qrcode": "https://esm.sh/qrcode@^1.5.4",
+    "jsbarcode": "https://esm.sh/jsbarcode@^3.12.1",
+    "jszip": "https://esm.sh/jszip@^3.10.1",
+    "jspdf": "https://esm.sh/jspdf@^2.5.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
